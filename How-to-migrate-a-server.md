@@ -5,6 +5,9 @@ Some initial preparation
 
 On source server
 * Clear out some old backups in /backups to make room on disk (if necessary)
+* Put discourse into read-only mode
+* Write down discourse S3 credentials
+* Do a manual backup of discourse
 * Put first server into read-only maintenance mode
 * Wait for background jobs to finish (or kill them if they're taking a long time)
 * service morph-worker stop
@@ -30,6 +33,9 @@ On local machine (for testing)
 ```
 * Switch off read-only mode on destination server
 * Test that things work as expected by clicking around and running a scraper
+* Fill in S3 credentials for discourse from earlier
+* Do restore of discourse from backup
+* Test some more
 
 On DNS:
 * Switch over to new ip address
