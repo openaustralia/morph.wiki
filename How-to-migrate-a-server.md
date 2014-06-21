@@ -39,7 +39,8 @@ On local machine (for testing)
 
 On DNS:
 * Switch over to new ip address
-* Wait an hour
-* Switch off old server
 
+Final updates:
+* Activate cronjobs on new server (probably just provision with ansible)
+* Switch off old server when everything is good
 
