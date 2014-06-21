@@ -36,6 +36,7 @@ On local machine (for testing)
 * Fill in S3 credentials for discourse from earlier
 * Do restore of discourse from backup
 * Test some more
+* sudo su - deploy; cd /var/www/current; bundle exec rake app:synchronise_repos RAILS_ENV=production
 
 On DNS:
 * Switch over to new ip address
