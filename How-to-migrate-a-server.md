@@ -44,4 +44,5 @@ On DNS:
 Final updates:
 * Activate cronjobs on new server (probably just provision with ansible)
 * Switch off old server when everything is good
+* Raise DNS TTL
 
