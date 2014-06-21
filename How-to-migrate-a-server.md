@@ -15,7 +15,7 @@ On source server
 * Wait about 10 minutes
 
 On destination server
-* rsync root@[ip of source server]:/var/www/current/db/backups/morph_backup.tar --progress
+* rsync root@[ip of source server]:/var/www/current/db/backups/morph_backup.tar . --progress
 * service morph-worker stop
 * service redis stop
 * sudo su - deploy; cd /var/www/current; bundle exec rake app:restore RAILS_ENV=production
