@@ -45,3 +45,31 @@ http://community.miniprofiler.com/t/rails-no-such-file-to-load-rack-mini-profile
 ### Step 11
 
 Foreman appears also to have problems on Windows, as detailed in [this pull-request](https://github.com/ddollar/foreman/pull/594/files#r47990949)
+
+## Current status
+
+Working up until Github auth comes back.
+
+http://127.0.0.1:3000/users/auth/github/callback?code={code}&state={state}
+
+````
+The 127.0.0.1 page isn’t working
+
+127.0.0.1 didn’t send any data.
+ERR_EMPTY_RESPONSE
+````
+
+````
+Puma 2.11.1 starting...
+* Min threads: 0, max threads: 16
+* Environment: test
+* Listening on tcp://0.0.0.0:3000
+I, [2016-05-06T14:48:22.981322 #1544]  INFO -- omniauth: (github) Request phase initiated.
+I, [2016-05-06T14:48:23.593462 #1544]  INFO -- omniauth: (github) Callback phase initiated.
+I, [2016-05-06T14:48:23.663484 #1544]  INFO -- omniauth: (github) Callback phase initiated.
+I, [2016-05-06T14:48:23.730505 #1544]  INFO -- omniauth: (github) Callback phase initiated.
+I, [2016-05-06T14:48:24.053480 #1544]  INFO -- omniauth: (github) Callback phase initiated.
+I, [2016-05-06T14:48:29.218677 #1544]  INFO -- omniauth: (github) Callback phase initiated.
+I, [2016-05-06T14:48:59.337696 #1544]  INFO -- omniauth: (github) Callback phase initiated.
+I, [2016-05-06T14:49:59.473620 #1544]  INFO -- omniauth: (github) Callback phase initiated.
+````
