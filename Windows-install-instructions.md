@@ -1,4 +1,4 @@
-## Draft Windows install instructions
+## Draft
 
 Please note these instructions are based on Windows 10 32-bit, with Ruby 2.2 installed via the [RailsInstaller](http://railsinstaller.org) package.
 They are enough to get a copy of the Morph.io website up and running for local development. Do not expect to be able to run/schedule scrapers at this stage.
@@ -41,3 +41,7 @@ Hope not to trigger this bundler bug: https://github.com/bundler/bundler/issues/
 
 This is to avoid having to load the `rack-mini-profiler` Gem, which appears to have problems on Windows.
 http://community.miniprofiler.com/t/rails-no-such-file-to-load-rack-mini-profiler-loaderror/85/4
+
+### Step 11
+
+Foreman appears also to have problems on Windows, as detailed in [this pull-request](https://github.com/ddollar/foreman/pull/594/files#r47990949)
